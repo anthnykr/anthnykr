@@ -12,6 +12,7 @@
 - 📸 **[Screenies](https://screenies.app/)** - AI-powered generator for App Store screenshots in all required sizes, matched to your app's features and branding
 - ✍️ **[Inkies](https://inkies.app/)** - Automated blog that researches, writes, fact-checks, and publishes a sourced article about your product every day
 - 🧩 **[Puzzle Time](https://puzzletime.io/)** - Daily puzzle games
+- 💬 **[Quip](https://github.com/anthnykr/quip)** - Spotlight for memes on macOS. Search by description and copy a meme without leaving your chat.
 
 #### Graveyard
 
